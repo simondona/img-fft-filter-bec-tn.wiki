@@ -5,7 +5,7 @@ For more informations see the README in the code.
 ## Roadmap
 
 * v1.2
- - not infinitely ask for sis at startup
+ - ~~not infinitely ask for sis at startup~~
  - multi-peak in single frame
  - movie integral normalization on/off
  - movie file format save to defaults
